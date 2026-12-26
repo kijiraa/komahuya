@@ -9,7 +9,8 @@
 <img width="1079" height="1080" alt="1000216465" src="https://github.com/user-attachments/assets/5a9a7504-4561-464b-9325-d0dc2675f931" />
 @just_kiki51 on tt
 
-<img width="1080" height="849" alt="1000216447" src="https://github.com/user-attachments/assets/5b788774-a451-471b-9049-89a28a24524e" />
+<img width="1079" height="1006" alt="110366" src="https://github.com/user-attachments/assets/7c12c200-9712-4814-930b-76e2ba689896" />
+
 @piano_icecream_ on tt
 
 <img width="1079" height="1066" alt="1000215928" src="https://github.com/user-attachments/assets/fa24345c-2b88-4f2e-aba6-6e3408179c0b" />
